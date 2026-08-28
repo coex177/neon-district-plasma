@@ -1,0 +1,12 @@
+# Build output -- regenerate with ./build.sh
+dist/
+assets/
+
+# Local machine state
+active
+backup/
+
+# Python
+__pycache__/
+*.pyc
+*.bak
