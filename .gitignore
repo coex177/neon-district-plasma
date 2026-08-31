@@ -10,3 +10,6 @@ backup/
 __pycache__/
 *.pyc
 *.bak
+
+# Session handoff notes -- machine state, not for the public repo
+HANDOFF.md
